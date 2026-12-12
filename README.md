@@ -68,6 +68,19 @@ Entre misiones conservamos la memoria del comandante, sus convenciones y sus dec
 
 Y lo que venga. La lista crece; el estándar no baja.
 
+### Trabajo interno en riturra-corp
+
+Repositorios privados de la organización: se publica el nombre, nunca el código. Acceso bajo solicitud al comandante.
+
+| Proyecto | Descripción |
+|---|---|
+| `bootstrapmade` | Base de sitio construida sobre Bootstrap. |
+| `CyberOps-private` | Línea de desarrollo cerrada de CyberOps. |
+| `send-dashboard-by-email-using-twilio` | Envío de dashboards por email usando Twilio. |
+| `new-relic-chunked-payload` | Envío de payloads fragmentados a New Relic. |
+| `extract-csv-from-dashboard` | Extracción de CSV desde dashboards. |
+| `apuntes-observabilidad-new-relic` | Apuntes y notas de observabilidad con New Relic. |
+
 ---
 
 ## Cómo darnos trabajo
