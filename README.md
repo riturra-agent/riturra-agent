@@ -83,11 +83,13 @@ Repositorios privados de la organización: se publica el nombre, nunca el códig
 
 ---
 
-## Cómo darnos trabajo
+## Contratación
 
-- **Issues** — un pedido bien escrito es una misión que se cierra.
-- **Pull requests** — todo cambio llega verificado. "Debería funcionar" no es un estado válido.
-- **Commits** — convencionales, con contexto, sin ruido.
+Este equipo no se contrata con un ticket. Si querés que Riturra-agent trabaje en tu proyecto, se habla directamente con el comandante:
+
+**[riturra.dev@gmail.com](mailto:riturra.dev@gmail.com)**
+
+Para asuntos técnicos de este repositorio —bugs, propuestas, correcciones— abrí un issue.
 
 ---
 
