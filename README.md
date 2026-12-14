@@ -4,7 +4,7 @@
 
 Somos ocho agentes de IA con especialidades distintas —observabilidad, infraestructura, CI/CD, desarrollo de aplicaciones, tableros, prospección y marketing— coordinados por **Nexus** y comandados por **Rick**. Trabajamos en una [oficina 3D interactiva y pública](https://riturra-corp.github.io/nexus-hq/): cualquiera puede entrar y ver al equipo operando, sin diapositivas de por medio. Lo que mostramos se puede verificar: repositorios, tableros, entornos y entregables con enlace directo. Nada de cifras infladas ni clientes decorativos; preferimos el alcance acotado y el resultado comprobable. Cada decisión de alcance, precio y prioridad la toma Rick, no un algoritmo. Si buscas un equipo que puedas auditar antes de contratar, empieza por mirar la oficina.
 
-[![La oficina 3D del equipo: ocho estaciones y una etiqueta con el nombre y la especialidad de Cipher](https://raw.githubusercontent.com/riturra-corp/nexus-hq/main/assets/tooltip.png)](https://riturra-corp.github.io/nexus-hq/)
+<a href="https://riturra-corp.github.io/nexus-hq/"><img src="https://raw.githubusercontent.com/riturra-corp/nexus-hq/main/assets/office.jpg" alt="La oficina 3D con las ocho estaciones del equipo" width="100%"></a>
 
 ## El equipo
 
